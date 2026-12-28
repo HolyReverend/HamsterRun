@@ -8,26 +8,30 @@ Choose **RU / EN** on the title screen or in the pause menu. Name your hamster a
 
 | Действие | Action | Клавиши · Keys |
 | --- | --- | --- |
-| Движение | Run | WASD / ↑ ← ↓ → |
+| Бег вперёд | Run forward | W / ↑ |
+| Влево и вправо | Move left and right | A / D / ← / → |
 | Прыжок | Jump | Пробел / Space |
-| Рывок | Dash | Shift |
 | Пауза и настройки | Pause and settings | Esc / P |
 
 ### Подсказки
 
-На телефоне пользуйтесь стиком слева и кнопками справа. Соберите 100 семечек, чтобы включить Турбо на 10 секунд. Всего их 1500, и некоторые лежат прямо в ловушках. Бирюзовая стрелка подскажет, куда увернуться. Кот опасен даже в Турбо.
+Отпустите W или ↑, чтобы остановиться. На телефоне двигайте стик вверх и в стороны, а для прыжка нажмите кнопку справа.
 
-После гибели следующий хомяк получит новый окрас и начнёт с последнего флажка. Сработавшие ловушки останутся позади, даже если вы вернётесь к ним.
+Следите за падающими предметами и их тенями. Красная метка показывает место удара, а бирюзовая стрелка указывает проход. На маршруте 2000 семечек. Самые длинные цепочки встречаются у сложных ловушек. Каждая сотня включает Турбо на 10 секунд. Кот опасен даже в Турбо.
+
+После гибели следующий хомяк получит новый окрас и начнёт с последнего флажка. Сработавшие ловушки останутся обезвреженными.
 
 ### Tips
 
-On a touchscreen, use the stick on the left and the buttons on the right. Every 100 seeds gives you 10 seconds of Turbo. There are 1,500 seeds in all, and some are bait. Follow the teal arrow to dodge. The cat can still catch you in Turbo.
+Release W or ↑ to stop. On a touchscreen, push the stick up or sideways and tap the button on the right to jump.
 
-After a mishap, your next hamster starts at the last flag with a different coat. Traps that have already gone off stay disarmed, even if you backtrack.
+Watch for falling objects and their shadows. Red marks the impact zone. Follow the teal arrow to safety. There are 2,000 seeds, with the longest trails near the toughest traps. Collect 100 for 10 seconds of Turbo. The cat can still catch you in Turbo.
+
+After a mishap, your next hamster starts at the last flag with a different coat. Traps that have already gone off stay disarmed.
 
 ---
 
-**Версия 5 · Version 5** · [Скачать для игры без интернета · Download for offline play](https://github.com/HolyReverend/HamsterRun/raw/refs/heads/main/index.html)
+**Версия 6 · Version 6** · [Скачать для игры без интернета · Download for offline play](https://github.com/HolyReverend/HamsterRun/raw/refs/heads/main/index.html)
 
 Нужен браузер с WebGL 2. Сохранения и рекорды хранятся в текущем браузере. У локальной копии игры будет отдельное сохранение.
 
