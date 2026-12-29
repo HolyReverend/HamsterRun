@@ -17,7 +17,9 @@ Choose **RU / EN** on the title screen or in the pause menu. Name your hamster a
 
 Отпустите W или ↑, чтобы остановиться. На телефоне двигайте стик вверх и в стороны, а для прыжка нажмите кнопку справа.
 
-Следите за падающими предметами и их тенями. Красная метка показывает место удара, а бирюзовая стрелка указывает проход. На маршруте 2000 семечек. Самые длинные цепочки встречаются у сложных ловушек. Каждая сотня включает Турбо на 10 секунд. Кот опасен даже в Турбо.
+Красная метка показывает место удара. Мятное кольцо с белым плюсом означает, что к предмету можно прикоснуться. Откройте переноску, чтобы хомяки-помощники подбирали пропущенные семечки. На мыльной луже прыгните, чтобы вернуть управление.
+
+На дорожке 2000 семечек. Ещё до 200 можно получить из бубликов и пирамид. Чтобы кот разбил пирамиду, заденьте её и уйдите с красной метки. Каждая сотня семечек включает Турбо на 10 секунд. Кот опасен даже в Турбо.
 
 После гибели следующий хомяк получит новый окрас и начнёт с последнего флажка. Сработавшие ловушки останутся обезвреженными.
 
@@ -25,13 +27,15 @@ Choose **RU / EN** on the title screen or in the pause menu. Name your hamster a
 
 Release W or ↑ to stop. On a touchscreen, push the stick up or sideways and tap the button on the right to jump.
 
-Watch for falling objects and their shadows. Red marks the impact zone. Follow the teal arrow to safety. There are 2,000 seeds, with the longest trails near the toughest traps. Collect 100 for 10 seconds of Turbo. The cat can still catch you in Turbo.
+Red marks the impact zone. A mint ring with a white plus means an object is safe to touch. Open a carrier to recruit hamsters who pick up seeds you miss. Jump to regain control on a soapy floor.
+
+There are 2,000 seeds on the trail and up to 200 more in bagels and stacks. Bump a stack and dodge the red paw to make the cat smash it. Every 100 seeds gives you 10 seconds of Turbo. The cat can still catch you in Turbo.
 
 After a mishap, your next hamster starts at the last flag with a different coat. Traps that have already gone off stay disarmed.
 
 ---
 
-**Версия 6 · Version 6** · [Скачать для игры без интернета · Download for offline play](https://github.com/HolyReverend/HamsterRun/raw/refs/heads/main/index.html)
+**Версия 7 · Version 7** · [Скачать для игры без интернета · Download for offline play](https://github.com/HolyReverend/HamsterRun/raw/refs/heads/main/index.html)
 
 Нужен браузер с WebGL 2. Сохранения и рекорды хранятся в текущем браузере. У локальной копии игры будет отдельное сохранение.
 
