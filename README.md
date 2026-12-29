@@ -21,7 +21,7 @@ Choose **RU / EN** on the title screen or in the pause menu. Name your hamster a
 
 На дорожке 2000 семечек. Ещё до 200 можно получить из бубликов и пирамид. Чтобы кот разбил пирамиду, заденьте её и уйдите с красной метки. Каждая сотня семечек включает Турбо на 10 секунд. Кот опасен даже в Турбо.
 
-После гибели следующий хомяк получит новый окрас и начнёт с последнего флажка. Сработавшие ловушки останутся обезвреженными.
+Соберите до пяти помощников. Звезда отмечает того, кто дольше всех в отряде. Если ведущий попадётся, вы сразу продолжите бег за самого опытного из выживших. К последнему флажку вы вернётесь, только если погибнет весь отряд. Сработавшие ловушки останутся обезвреженными.
 
 ### Tips
 
@@ -31,11 +31,11 @@ Red marks the impact zone. A mint ring with a white plus means an object is safe
 
 There are 2,000 seeds on the trail and up to 200 more in bagels and stacks. Bump a stack and dodge the red paw to make the cat smash it. Every 100 seeds gives you 10 seconds of Turbo. The cat can still catch you in Turbo.
 
-After a mishap, your next hamster starts at the last flag with a different coat. Traps that have already gone off stay disarmed.
+Recruit up to five helpers. A star marks the one who joined first. If your leader gets caught, you immediately take control of the longest-serving survivor. You only return to the last flag if the whole team is lost. Traps that have already gone off stay disarmed.
 
 ---
 
-**Версия 7 · Version 7** · [Скачать для игры без интернета · Download for offline play](https://github.com/HolyReverend/HamsterRun/raw/refs/heads/main/index.html)
+**Версия 8 · Version 8** · [Скачать для игры без интернета · Download for offline play](https://github.com/HolyReverend/HamsterRun/raw/refs/heads/main/index.html)
 
 Нужен браузер с WebGL 2. Сохранения и рекорды хранятся в текущем браузере. У локальной копии игры будет отдельное сохранение.
 
